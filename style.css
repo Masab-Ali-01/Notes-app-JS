@@ -1,0 +1,157 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    padding: 10px;
+}
+
+.notes-container {
+    width: 50%;
+    height: 97vmin;
+    background-color: #8AB9B5;
+    padding: 10px;
+    overflow-y: scroll;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    z-index: 1;
+}
+
+.note {
+    background-color: #0EB1D2;
+    width: 100%;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+}
+
+.heading {
+    width: 100px;
+    display: flex;
+    flex-wrap: wrap;
+    font-size: 1.3rem;
+}
+
+.container {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    gap: 20px;
+}
+
+.note-display {
+    width: 50%;
+    height: 97vmin;
+    background-color: #8AB9B5;
+    padding: 10px;
+    z-index: 1;
+}
+
+.display-head {
+    font-weight: 700;
+    font-size: 2.5rem;
+    text-decoration: underline;
+    margin-bottom: 20px;
+    background-color: #025a6b;
+    padding: 10px;
+    height: 10%;
+}
+
+.display-body {
+    font-weight: 400;
+    background-color: #025a6b;
+    height: 85%;
+    padding: 10px;
+}
+
+.head {
+    font-size: 2rem;
+    text-align: center;
+    font-weight: 500;
+    width: 100%;
+    height: 50px;
+}
+
+.delete {
+    background-color: #025a6b;
+    border: none;
+    padding: 10px;
+    color: #fff;
+    border-radius: 5px;
+    font-weight: 500;
+}
+
+.add-note-btn {
+    width: 100px;
+    height: 50px;
+    border: none;
+    border-radius: 50px;
+    font-size:1.3rem;
+    font-weight: 500;
+}
+.add-note-menue{
+    position: absolute;
+    top: 40px;
+    background-color: #025a6b;
+    width: 70%;
+    height: 90vmin;
+    z-index: 10;
+    padding: 20px;
+    transition: 0.5s;
+    border: 5px solid;
+}
+
+.hidden{
+    left: -1300px;
+}
+
+.show{
+    left: 15%;
+}
+
+.add-note-menue form{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+    height: 100%;
+}
+
+.add-heading{
+    border: none;
+    height: 40px;
+    padding: 10px;
+    font-size: 1.3rem;
+}
+
+.add-body{
+    height: 90%;
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    border: none;
+    padding: 20px;
+    font-size: 1.2rem;
+}
+.submit{
+    width: 30%;
+    border: none;
+    padding: 10px;
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+
+.close{
+    width: 30%;
+    border: none;
+    padding: 10px;
+    font-size: 1.2rem;
+    font-weight: 500;
+}
